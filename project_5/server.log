@@ -1,0 +1,25 @@
+University Event Registration Server listening on port 9090...
+[CONNECT] Client 127.0.0.1:47180 connected (slot 0)
+[AUTH FAIL] Rejected unauthorized ID from 127.0.0.1:47180
+[CONNECT] Client 127.0.0.1:47184 connected (slot 0)
+[AUTH OK] Student STU1001 authenticated from 127.0.0.1:47184
+[CONNECT] Client 127.0.0.1:47192 connected (slot 1)
+[AUTH OK] Student STU1002 authenticated from 127.0.0.1:47192
+[CONNECT] Client 127.0.0.1:47196 connected (slot 2)
+[AUTH OK] Student STU1003 authenticated from 127.0.0.1:47196
+[CONNECT] Client 127.0.0.1:47198 connected (slot 3)
+[AUTH OK] Student STU1004 authenticated from 127.0.0.1:47198
+[CONNECT] Client 127.0.0.1:47208 connected (slot 4)
+[AUTH OK] Student STU1005 authenticated from 127.0.0.1:47208
+[CONNECT] Client 127.0.0.1:47212 connected (slot 5)
+[AUTH OK] Student STU1006 authenticated from 127.0.0.1:47212
+[REG] Student STU1001 registered for Event 102 (Cybersecurity Seminar) [1/4]
+[REG] Student STU1002 registered for Event 102 (Cybersecurity Seminar) [2/4]
+[REG] Student STU1003 registered for Event 102 (Cybersecurity Seminar) [3/4]
+[REG] Student STU1004 registered for Event 102 (Cybersecurity Seminar) [4/4]
+[EXIT] Student STU1002 (127.0.0.1:47192) ended session.
+[EXIT] Student STU1003 (127.0.0.1:47196) ended session.
+[EXIT] Student STU1004 (127.0.0.1:47198) ended session.
+[EXIT] Student STU1005 (127.0.0.1:47208) ended session.
+[EXIT] Student STU1006 (127.0.0.1:47212) ended session.
+[EXIT] Student STU1001 (127.0.0.1:47184) ended session.
